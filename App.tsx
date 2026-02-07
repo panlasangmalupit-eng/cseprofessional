@@ -358,7 +358,12 @@ const App = () => {
   useEffect(() => {
     const migrateQuestions = async () => {
       // Guard: Check if already done or if DB is missing
-      if (localStorage.getItem("cse_db_migration_complete") === "true" || !db)
+      if (
+        localStorage.getItem("cse_db_migration_complete") === "true" ||
+        !db ||
+        !isOnline ||
+        !user?.isAdmin
+      )
         return;
 
       try {
@@ -400,7 +405,7 @@ const App = () => {
     // Delay slightly to allow app to load
     const timer = setTimeout(migrateQuestions, 3000);
     return () => clearTimeout(timer);
-  }, [db]);
+  }, [db, isOnline, user]);
 
   // Cloud Sync Effect for Exam Progress (Debounced)
   useEffect(() => {
@@ -502,7 +507,9 @@ const App = () => {
       // Updated key to force re-migration for new questions (Clerical/Analytical)
       if (
         localStorage.getItem("cse_fetched_migration_complete_v2") === "true" ||
-        !db
+        !db ||
+        !isOnline ||
+        !user?.isAdmin
       )
         return;
       try {
@@ -537,7 +544,7 @@ const App = () => {
     // Delay to allow auth/db init
     const timer = setTimeout(migrateFetchedQuestions, 5000);
     return () => clearTimeout(timer);
-  }, [db]);
+  }, [db, isOnline, user]);
 
   // Persist Quiz State (Local)
   useEffect(() => {
