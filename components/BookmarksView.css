@@ -1,0 +1,213 @@
+.bookmarks-view {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom: 3rem;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: var(--text-secondary);
+    background: var(--bg-card);
+    border-radius: 1rem;
+    border: 2px dashed var(--border);
+    margin-top: 2rem;
+}
+
+.category-filters {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    scrollbar-width: thin;
+}
+
+.bookmarks-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Modern Card Design */
+.bookmark-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    overflow: hidden;
+}
+
+.bookmark-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Glassmorphism Header Effect - Optional top accent */
+.bookmark-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--brand-400), var(--brand-600));
+    opacity: 0.8;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.category-badge-modern {
+    background: var(--brand-50);
+    color: var(--brand-700);
+    padding: 0.35rem 0.85rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: 1px solid var(--brand-200);
+}
+
+.btn-remove-bookmark {
+    background: transparent;
+    border: 1px solid #fee2e2;
+    color: #ef4444;
+    cursor: pointer;
+    font-size: 0.85rem;
+    padding: 0.4rem 0.85rem;
+    border-radius: 0.5rem;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-weight: 600;
+}
+
+.btn-remove-bookmark:hover {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #dc2626;
+}
+
+.btn-remove-bookmark .icon {
+    font-size: 1rem;
+}
+
+.question-text {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.option-item {
+    padding: 1rem;
+    border-radius: 0.75rem;
+    background: var(--bg-app);
+    border: 1px solid var(--border);
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.2s;
+}
+
+.option-marker {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    font-weight: 600;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.option-content {
+    flex: 1;
+}
+
+.option-item.correct {
+    background: #ecfdf5; /* emerald-50 */
+    border-color: #a7f3d0; /* emerald-200 */
+    color: #065f46; /* emerald-800 */
+}
+
+.option-item.correct .option-marker {
+    background: #10b981;
+    border-color: #10b981;
+    color: white;
+}
+
+.check-mark {
+    color: #059669;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Explanation Box - Amber Theme */
+.explanation-box {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background: #fffbeb; /* amber-50 */
+    border-left: 6px solid #f59e0b; /* amber-500 */
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    animation: fade-in 0.5s ease;
+}
+
+.explanation-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.explanation-icon {
+    font-size: 1.2rem;
+}
+
+.explanation-title {
+    font-weight: 700;
+    color: #b45309; /* amber-700 */
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.explanation-content {
+    color: #451a03; /* amber-950 */
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.explanation-paragraph {
+    margin-bottom: 0.5rem;
+}
+
+.explanation-paragraph:last-child {
+    margin-bottom: 0;
+}

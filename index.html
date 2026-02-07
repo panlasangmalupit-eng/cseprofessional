@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://apis.google.com https://www.googletagmanager.com https://*.firebaseapp.com https://*.firebase.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https: https://lh3.googleusercontent.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://api.paymongo.com https://generativelanguage.googleapis.com https://*.firebaseio.com https://api.dictionaryapi.dev; media-src 'self' https://api.dictionaryapi.dev; frame-src 'self' https://js.stripe.com https://hooks.stripe.com https://*.firebaseapp.com; object-src 'none';">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE PROFESSIONAL 2025 - Civil Service Exam Reviewer</title>
+    
+    <!-- Open Graph / Facebook / Messenger -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://csemaster-1b771.web.app/">
+    <meta property="og:title" content="CSE PROFESSIONAL 2025 - Civil Service Exam Reviewer">
+    <meta property="og:description" content="Free Civil Service Exam (CSE) Reviewer 2025 Philippines. Practice tests for Professional and Sub-Professional levels.">
+    <meta property="og:image" content="https://csemaster-1b771.web.app/pwa-icon.svg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://csemaster-1b771.web.app/">
+    <meta property="twitter:title" content="CSE PROFESSIONAL 2025 - Civil Service Exam Reviewer">
+    <meta property="twitter:description" content="Free Civil Service Exam (CSE) Reviewer 2025 Philippines. Practice tests for Professional and Sub-Professional levels.">
+    <meta property="twitter:image" content="https://csemaster-1b771.web.app/pwa-icon.svg">
+
+    <meta name="theme-color" content="#2563eb">
+    <meta name="description" content="Free Civil Service Exam (CSE) Reviewer 2025 Philippines. Practice tests for Professional and Sub-Professional levels.">
+    <meta name="keywords" content="CSE Reviewer, Civil Service Exam Philippines, CSE 2025, Free Reviewer, Professional, Sub-Professional">
+    <script>
+      // AGGRESSIVE CONSOLE SILENCER
+      // Injected immediately in HEAD to catch all early logs
+      (function() {
+        var noop = function() {};
+        // Keep real error for critical crashes, but filter noise
+        var realError = console.error;
+        
+        console.log = noop;
+        console.info = noop;
+        console.warn = noop;
+        console.debug = noop;
+        console.group = noop;
+        console.groupCollapsed = noop;
+        console.groupEnd = noop;
+
+        console.error = function() {
+          var args = Array.from(arguments);
+          var suppress = args.some(function(arg) {
+            if (typeof arg === 'string') {
+              return (
+                arg.includes('Cloud sync skipped') ||
+                arg.includes('Network glitch') ||
+                arg.includes('Firebase init failed') ||
+                arg.includes('SW registered') ||
+                arg.includes('Dictionary') ||
+                arg.includes('Workbox') ||
+                arg.includes('Failed to fetch announcements') ||
+                arg.includes('auth/network-request-failed') ||
+                arg.includes('ERR_NETWORK_IO_SUSPENDED') ||
+                arg.includes('ERR_NETWORK_CHANGED')
+              );
+            }
+            if (arg && typeof arg === 'object') {
+              var msg = arg.message || (arg.toString && arg.toString()) || '';
+              var code = arg.code || '';
+              return (
+                msg.includes('auth/network-request-failed') ||
+                msg.includes('Failed to fetch announcements') ||
+                msg.includes('ERR_NETWORK_IO_SUSPENDED') ||
+                msg.includes('ERR_NETWORK_CHANGED') ||
+                code === 'auth/network-request-failed'
+              );
+            }
+            return false;
+          });
+          if (suppress) return;
+          realError.apply(console, args);
+        };
+      })();
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
